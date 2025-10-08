@@ -1,0 +1,29 @@
+body {
+    background-color: blue;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+.navbar{
+    background-color: rgb(201, 137, 8);
+    font-size: larger;
+    align-self: start;
+}
+.section {
+    color: white;
+}
+.footer {
+    display: grid;
+    text-align: center;
+    font-size: 20px;
+    background: rgb(16, 16, 83);
+    color: #d1d5db;
+}
+.logo{
+    border-radius: 50%;
+    height: auto;
+    width: 45px;
+    padding-right:20px;
+    padding-left: 20px;
+}
